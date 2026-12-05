@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Portfolio | Aspiring Web Developer</title>
+<title>Zubeda Hassan | Portfolio</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <div class="wrap">
-    <span class="logo" data-name>Your Name</span>
+    <span class="logo" data-name>Zubeda Hassan</span>
     <nav>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
@@ -21,8 +21,8 @@
 
 <main>
   <div class="wrap hero">
-    <h1>Hi, I’m <span data-name>Your Name</span></h1>
-    <p>Aspiring web developer and programming student at IYF Weekend Academy.</p>
+    <h1>Hi, I’m <span data-name>Zubeda Hassan</span></h1>
+    <p>Student at IYF Weekend Academy, currently learning programming and aspiring to become a web developer.</p>
     <a class="btn" href="#projects">View my project</a>
     <a class="btn alt" href="#contact">Contact me</a>
   </div>
@@ -30,7 +30,7 @@
   <section id="about">
     <div class="wrap">
       <h2>About me</h2>
-      <p>I’m a student at IYF Weekend Academy, pursuing programming and growing as an aspiring web developer. I build projects to practise my skills, using CSS, JavaScript, MongoDB and C++.</p>
+      <p>I’m Zubeda Hassan, a student at IYF Weekend Academy. I’m currently learning programming and building projects to practise my skills with AI, APIs, JavaScript, MongoDB, Git and GitHub.</p>
     </div>
   </section>
 
@@ -38,10 +38,11 @@
     <div class="wrap">
       <h2>Skills</h2>
       <div class="grid">
-        <div class="card"><h3>CSS</h3><p>Styling pages and building responsive layouts.</p></div>
-        <div class="card"><h3>JavaScript</h3><p>Adding logic and interaction to web pages.</p></div>
-        <div class="card"><h3>MongoDB</h3><p>Storing and retrieving application data.</p></div>
-        <div class="card"><h3>C++</h3><p>Programming fundamentals and problem solving.</p></div>
+        <div class="card"><h3>AI</h3><p>Exploring artificial intelligence and how to use it in projects.</p></div>
+        <div class="card"><h3>API</h3><p>Building and connecting to APIs.</p></div>
+        <div class="card"><h3>JavaScript</h3><p>Making web pages and apps interactive.</p></div>
+        <div class="card"><h3>MongoDB &amp; Mongoose</h3><p>Storing and managing application data.</p></div>
+        <div class="card"><h3>Git &amp; GitHub</h3><p>Version control and sharing code.</p></div>
       </div>
     </div>
   </section>
@@ -50,7 +51,7 @@
     <div class="wrap">
       <h2>Projects</h2>
       <div class="card">
-        <h3>RentalSmart</h3>
+        <h3>RentSmart</h3>
         <p>A rental app where people search for houses with description, cost and location, and landlords post their houses with descriptions.</p>
         <span class="chip">Frontend on Vercel</span><span class="chip">Backend on Render</span>
       </div>
@@ -62,13 +63,13 @@
       <h2>Contact me</h2>
       <div class="contact">
         <div>
-          <p><strong data-name>Your Name</strong></p>
-          <p>Email: <a id="mail" href="#">your.email@example.com</a></p>
-          <p>Phone: <a id="tel" href="#">+00 000 000 000</a></p>
+          <p><strong data-name>Zubeda Hassan</strong></p>
+          <p>You can contact me through:</p>
+          <p>Email: <a id="mail" href="#">zubedahassan01@gmail.com</a></p>
         </div>
         <form id="form">
-          <input id="fname" placeholder="Your name" required>
-          <input id="femail" type="email" placeholder="Your email" required>
+          <input id="fname" placeholder="Name" required>
+          <input id="femail" type="email" placeholder="Email" required>
           <textarea id="fmsg" rows="5" placeholder="Your message" required></textarea>
           <button class="btn" type="submit">Send message</button>
           <p class="note" id="note"></p>
@@ -78,19 +79,15 @@
   </section>
 </main>
 
-<footer>© <span id="year"></span> <span data-name>Your Name</span>. All rights reserved.</footer>
+<footer>© <span id="year"></span> <span data-name>Zubeda Hassan</span>. All rights reserved.</footer>
 
 <script>
-// Edit these three values with your own details.
-const PROFILE = { name: "Your Name", email: "your.email@example.com", phone: "+00 000 000 000" };
+const PROFILE = { name: "Zubeda Hassan", email: "zubedahassan01@gmail.com" };
 
 document.querySelectorAll("[data-name]").forEach(function (el) { el.textContent = PROFILE.name; });
 const mail = document.getElementById("mail");
 mail.textContent = PROFILE.email;
 mail.href = "mailto:" + PROFILE.email;
-const tel = document.getElementById("tel");
-tel.textContent = PROFILE.phone;
-tel.href = "tel:" + PROFILE.phone.replace(/[^+\d]/g, "");
 document.getElementById("year").textContent = new Date().getFullYear();
 
 document.getElementById("form").addEventListener("submit", function (e) {
